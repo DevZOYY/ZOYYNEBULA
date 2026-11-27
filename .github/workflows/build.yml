@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Extract source zip
-        run: unzip -q ZOYY-NEBULA-SOURCE.zip
+        run: unzip -q ZOYY-NEBULA-v2.zip
 
       - uses: actions/setup-java@v4
         with:
@@ -36,3 +36,4 @@ jobs:
           name: ZOYY-NEBULA-CLIENT
           path: zoyy-nebula/build/libs/ZOYY-NEBULA-CLIENT.jar
           if-no-files-found: error
+          
